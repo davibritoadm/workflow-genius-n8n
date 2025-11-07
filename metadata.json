@@ -1,0 +1,7 @@
+{
+  "name": "n8n Workflow AI Assistant",
+  "description": "An AI-powered chatbot that helps you create n8n workflows by understanding your needs through text, voice, and video analysis. It generates ready-to-import JSON configurations for seamless automation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
